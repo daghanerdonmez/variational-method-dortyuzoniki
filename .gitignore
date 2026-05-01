@@ -1,5 +1,12 @@
-.DS_Store
+# Genel gitignore'lar
 /.venv
-*.png
-*.csv
-*.pdf
+.DS_Store
+
+# Dağhan'ın gitignore'ları
+/daghan/*.png
+/daghan/*.csv
+/daghan/*.pdf
+
+# Erencem'in gitignore'ları
+
+# Orkun'un gitignore'ları
