@@ -3,9 +3,10 @@
 .DS_Store
 
 # Dağhan'ın gitignore'ları
-/daghan/*.png
-/daghan/*.csv
-/daghan/*.pdf
+/daghan/**/*.png
+/daghan/**/*.csv
+/daghan/**/*.pdf
+/daghan/logs and plots/
 
 # Erencem'in gitignore'ları
 
